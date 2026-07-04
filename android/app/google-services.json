@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "873402541001",
+    "project_id": "bagicha2-3ed6a",
+    "storage_bucket": "bagicha2-3ed6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873402541001:android:cb8b30baf08f3ac99e3e18",
+        "android_client_info": {
+          "package_name": "com.example.bagicha"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "873402541001-jsh0841teln9qcf6rsmhiqrvtnfclami.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bagicha",
+            "certificate_hash": "777162ec62c11c601ebf6e2d85b4468cfcebe6a7"
+          }
+        },
+        {
+          "client_id": "873402541001-ukh9mk58iviht7gmonpr0i0cukv5u4l6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC49TpIETSzec9Mo4DKzjos6BZsDPZMJTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "873402541001-ukh9mk58iviht7gmonpr0i0cukv5u4l6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "873402541001-m3jh7fsocef1pi7icmo0bg927t7eieot.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bagicha"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

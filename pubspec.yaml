@@ -1,0 +1,113 @@
+name: bagicha
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  table_calendar: ^3.2.0
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.3
+  firebase_storage: ^12.4.6
+  cloud_firestore: ^5.6.7
+  http: ^1.4.0
+  google_sign_in: ^6.3.0
+  camera: ^0.11.1
+  image_picker: ^1.1.2
+  firebase_messaging: ^15.2.6
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+  flutter_local_notifications: ^19.2.1
+  timezone: ^0.10.1
+  permission_handler: ^12.0.0+1
+  provider: ^6.1.1
+  
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/bg.png
+    - assets/images/logo.png
+    - assets/images/google_logo.png
+    - assets/images/10.png
+    - assets/images/11.png
+    - assets/images/12.png
+    - assets/images/13.png
+    - assets/images/15.png
+    - assets/images/16.png
+    - assets/images/flowering.png
+    - assets/images/herbs.png
+    - assets/images/foliage.png
+    - assets/images/succulents.png
+    - assets/images/vegetables.png
+    - assets/images/orchid.png
+    - assets/images/profile.png
+    - assets/images/22.png
+    - assets/images/18.png
+    - assets/images/20.png
+    - assets/images/chart.png
+    - assets/images/watering(1).png
+    - assets/images/watering(2).png
+    - assets/images/watering(3).png
+    - assets/images/watering(4).png
+    - assets/images/watering(5).png
+    - assets/images/fertilizer(1).png
+    - assets/images/fertilizer(2).png
+    - assets/images/fertilizer(3).png
+    - assets/images/fertilizer(4).png
+    - assets/images/fertilizer(5).png
+    - assets/images/reporting(1).png
+    - assets/images/reporting(2).png
+    - assets/images/reporting(3).png
+    - assets/images/reporting(4).png
+    - assets/images/reporting(5).png
+    - assets/images/reporting(6).png
+    - assets/images/cleaning(1).png
+    - assets/images/cleaning(2).png
+    - assets/images/cleaning(3).png
+    - assets/images/cleaning(4).png
+    - assets/images/cleaning(5).png
+    - assets/images/cleaning(6).png
+    - assets/images/cleaning(7).png
+    - assets/images/misting(1).png
+    - assets/images/misting(2).png
+    - assets/images/misting(3).png
+    - assets/images/misting(4).png
+    - assets/images/sunlight(1).png
+    - assets/images/sunlight(2).png
+    - assets/images/sunlight(3).png
+    - assets/images/temperature(1).png
+    - assets/images/temperature(2).png
+    - assets/images/temperature(3).png
+    - assets/images/temperature(4).png
+    - assets/images/temperature(5).png
+    - assets/images/hardiness(1).png
+    - assets/images/hardiness(2).png
+    - assets/images/hardiness(3).png
+    - assets/images/disease_logo.png
+    - assets/images/disease.png
+    
+    - assets/images/thrips.png
+    
+    - assets/images/powdery.png
+    - assets/images/mealy.png
+    
+    - assets/images/black_spot.png
+    - assets/images/fungus.png
+    - assets/images/spider_mites.png
+    - assets/images/white.png
+
+
